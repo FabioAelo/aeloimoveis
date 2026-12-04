@@ -11,6 +11,12 @@
   "theme_color": "#10253d",
   "icons": [
     {
+      "src": "/icons/aelo-app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
       "src": "/logo-aelo-imoveis.png",
       "sizes": "1536x1536",
       "type": "image/png",
