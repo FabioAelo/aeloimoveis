@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="104" fill="#071525"/>
+  <path d="M104 300 256 92l152 208" fill="none" stroke="#d6a83e" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M148 300v-40l108-148 108 148v40" fill="none" stroke="#f1d27c" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M202 300v-78h108v78" fill="none" stroke="#d6a83e" stroke-width="17" stroke-linejoin="round"/>
+  <path d="M229 300v-48h54v48" fill="#d6a83e"/>
+  <text x="256" y="393" text-anchor="middle" font-family="Georgia,serif" font-size="90" font-weight="700" letter-spacing="2" fill="#f5f1e8">AELO</text>
+  <path d="M132 423h248" stroke="#d6a83e" stroke-width="7" stroke-linecap="round"/>
+</svg>
