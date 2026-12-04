@@ -764,6 +764,17 @@ window.AELO_SITE_VERSION='49.3';
 .modal-body #modal-description.is-empty{color:#687587!important;font-style:italic!important;}
 @media(max-width:900px){.modal-body #modal-description{max-height:none!important;min-height:90px!important;}}
 </style>
+
+  <!-- Aelo Imóveis PWA -->
+  <meta name="theme-color" content="#10253d">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Aelo Imóveis">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/png" href="/logo-aelo-imoveis.png">
+  <link rel="apple-touch-icon" href="/logo-aelo-imoveis.png">
+
 </head>
 <body>
   <header class="site-header">
@@ -1393,6 +1404,18 @@ window.AELO_SITE_VERSION='49.3';
 .aelo-calendar-svg{width:1.05em;height:1.05em;display:block;flex:none}
 .aelo-season-calendar-icon{width:18px;height:18px}
 </style>
+
+<script>
+  // Registro do aplicativo instalável Aelo Imóveis.
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/service-worker.js").catch(function (error) {
+        console.warn("Não foi possível registrar o service worker da Aelo Imóveis:", error);
+      });
+    });
+  }
+</script>
+
 </body>
 </html>
 
